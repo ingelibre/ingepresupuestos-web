@@ -122,7 +122,15 @@
         "name": "¿Cómo se instala en Linux?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Descarga el .AppImage, dale permisos de ejecución y doble click. No requiere instalación."
+          "text": "Descarga el .AppImage, dale permisos de ejecución y doble click. No requiere instalación. Si no abre en Ubuntu 22.04 o más nuevo, instala FUSE 2: sudo apt install libfuse2 (Ubuntu 24.04: libfuse2t64)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo actualizo a una versión nueva?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No hace falta desinstalar. En Windows, ejecuta el instalador nuevo encima; con el .AppImage, reemplaza el archivo. Flatpak y Snap se actualizan solos. Tus proyectos y catálogos se conservan."
         }
       },
       {
@@ -759,6 +767,11 @@
         <details class="faq-item">
           <summary>¿Cómo se instala en Linux?</summary>
           <p>Dos opciones: descarga el <code>.AppImage</code>, dale permisos de ejecución y doble click (sin instalar); o instálalo como <strong>Flatpak</strong> con <code>flatpak install --from https://downloads.ingepresupuestos.com/flatpak/ingepresupuestos.flatpakref</code> (edición completa, con actualizaciones automáticas y reportes ODT/ODS).</p>
+          <p>Si el <code>.AppImage</code> no abre en Ubuntu 22.04 o más nuevo, falta la librería FUSE 2: instálala con <code>sudo apt install libfuse2</code> (en Ubuntu 24.04 / Mint 22: <code>sudo apt install libfuse2t64</code>).</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Cómo actualizo a una versión nueva?</summary>
+          <p>No hace falta desinstalar. En Windows, ejecuta el instalador nuevo encima del que tienes; con el <code>.AppImage</code>, reemplaza el archivo viejo por el nuevo. Flatpak y Snap se actualizan solos. Tus proyectos y catálogos se conservan: se guardan aparte del programa.</p>
         </details>
         <details class="faq-item">
           <summary>¿Funciona con MS Project?</summary>
