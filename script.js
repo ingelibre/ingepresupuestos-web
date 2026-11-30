@@ -309,4 +309,36 @@
     });
   })();
 
+
+  /* ── Tras descargar: gracias y una invitación a apoyar (como IngeTrazo e
+     IngeCAD). Solo las descargas del programa, no las de IngeConverter. ── */
+  (function () {
+    let shown = false;
+    function thanks() {
+      if (shown) return;
+      shown = true;
+      const box = document.createElement('div');
+      box.className = 'dl-thanks';
+      box.setAttribute('role', 'status');
+      const txt = document.createElement('div');
+      const h = document.createElement('strong');
+      h.textContent = '¡Gracias por descargar IngePresupuestos!';
+      const p = document.createElement('span');
+      p.textContent = 'Es libre y crece con la ayuda de quienes lo usan, lo prueban y contribuyen. Si te ahorra horas, apóyanos a seguir manteniéndolo.';
+      txt.appendChild(h); txt.appendChild(p);
+      const a = document.createElement('a');
+      a.className = 'btn btn-heart btn-sm'; a.href = '/apoyar'; a.textContent = 'Apoyar';
+      const x = document.createElement('button');
+      x.type = 'button'; x.className = 'dl-thanks-close'; x.setAttribute('aria-label', 'Cerrar');
+      x.textContent = '×';
+      x.addEventListener('click', () => box.classList.remove('show'));
+      box.appendChild(txt); box.appendChild(a); box.appendChild(x);
+      document.body.appendChild(box);
+      setTimeout(() => box.classList.add('show'), 600);
+    }
+    document.querySelectorAll('a.dl-card').forEach(c => {
+      if (!(c.id || '').startsWith('dl-ic-')) c.addEventListener('click', thanks);
+    });
+  })();
+
 })();
