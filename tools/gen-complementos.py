@@ -93,7 +93,7 @@ datos = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name
     <div class="container">
       <div class="section-head">
         <h1>Complementos</h1>
-        <p>Formatos de tu país, metrados, reportes y temas. Los {n} vienen con IngePresupuestos 3.2.4, son libres y cada uno se activa solo donde lo necesitas. <a href="#instalar" class="ext-how">¿Cómo se instalan?</a></p>
+        <p>Formatos de tu país, metrados, reportes y temas. Los {n} vienen con IngePresupuestos 3.2.6, son libres y cada uno se activa solo donde lo necesitas. <a href="#instalar" class="ext-how">¿Cómo se instalan?</a></p>
       </div>
 
       <div class="ext-tools">
